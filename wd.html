@@ -3,368 +3,236 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>WD Lab Assignment — Q1 to Q10 (Combined)</title>
+  <title>wd Lab Assignment — Q1 to Q10 (Combined)</title>
+
+  <!-- External CSS -->
   <link rel="stylesheet" href="wd.css">
-
-  <style>
-    /* General page layout */
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.5;
-      margin: 20px;
-      background: #f7f9fb;
-      color: #111;
-    }
-    header {
-      text-align: center;
-      margin-bottom: 18px;
-    }
-    h1 { margin: 6px 0 2px; font-size: 28px; }
-    p.lead { margin-top: 0; color: #444; }
-
-    /* Question card styling (highlighted areas) */
-    .question {
-      background: linear-gradient(90deg,#fffefc,#f6fbff);
-      border: 3px solid #ffd54f; /* visible highlight */
-      box-shadow: 0 6px 16px rgba(20,20,60,0.06);
-      padding: 14px;
-      border-radius: 10px;
-      margin-bottom: 20px;
-    }
-    .qtitle {
-      background: #ffd54f;
-      display: inline-block;
-      padding: 6px 10px;
-      border-radius: 6px;
-      font-weight: 700;
-      margin-bottom: 10px;
-    }
-    pre.code {
-      background: #0f1721;
-      color: #d6f8ff;
-      padding: 10px;
-      overflow:auto;
-      border-radius: 6px;
-      font-family: 'Courier New', monospace;
-      font-size: 13px;
-    }
-
-    /* small helpers and layout inside cards */
-    .example { margin-top: 10px; }
-    table.faculty { border-collapse: collapse; width: 100%; }
-    table.faculty th, table.faculty td { border: 1px solid #333; padding: 6px; text-align: left; }
-    label { display:inline-block; width:120px; }
-
-    /* media placeholders */
-    .media { display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap; }
-
-    /* result styling */
-    #result { margin-top: 8px; font-weight:700; }
-
-    /* print-friendly adjustments */
-    @media print {
-      body { margin: 6mm; background: white; }
-      .question { box-shadow: none; border-width: 4px; page-break-inside: avoid; }
-      pre.code { font-size: 11px; color: black; background: #f4f4f4; }
-    }
-
-    /* small nav */
-    nav { margin-bottom: 12px; }
-    nav a { margin-right: 8px; text-decoration:none; color:#0066cc; }
-  </style>
 </head>
+
 <body>
-  <header>
-    <h1>WD Lab Assignment — Q1 to Q10 (Combined)</h1>
-    <p class="lead">Prepared by: <strong>Aman Singh</strong> — All question areas are highlighted for easy printing.</p>
-    <nav>
-      Jump to:
-      <a href="#q1">Q1</a> |
-      <a href="#q2">Q2</a> |
-      <a href="#q3">Q3</a> |
-      <a href="#q4">Q4</a> |
-      <a href="#q5">Q5</a> |
-      <a href="#q6">Q6</a> |
-      <a href="#q7">Q7</a> |
-      <a href="#q8">Q8</a> |
-      <a href="#q9">Q9</a> |
-      <a href="#q10">Q10</a>
-    </nav>
-  </header>
 
-  <!-- Q1 -->
-  <section id="q1" class="question">
-    <div class="qtitle">Q1: Simple HTML Webpage</div>
-    <div class="example">
-      <h2>Welcome to My Webpage</h2>
-      <p>This is a simple paragraph written for the assignment.</p>
-      <p><strong>Name:</strong> Aman Singh</p>
+<header>
+  <h1>Web Development Lab Assignment — Q1 to Q10</h1>
+  <p class="lead">
+    Prepared by: <strong>Aman Singh</strong> <br>
+    Submited to: <strong>Ms.Rafat fatima </strong> <br>
+    All question sections are clearly highlighted.
+  </p>
 
-      <details>
-        <summary>HTML code (for teacher)</summary>
-        <pre class="code">&lt;!DOCTYPE html&gt;
-&lt;html&gt;
-&lt;head&gt;
-  &lt;title&gt;Simple Webpage&lt;/title&gt;
-&lt;/head&gt;
-&lt;body&gt;
-  &lt;h1&gt;Welcome to My Webpage&lt;/h1&gt;
-  &lt;p&gt;This is a simple paragraph written for the assignment.&lt;/p&gt;
-  &lt;p&gt;&lt;b&gt;Name:&lt;/b&gt; Aman Singh&lt;/p&gt;
-&lt;/body&gt;
-&lt;/html&gt;
-</pre>
-      </details>
+  <nav>
+    <a href="#q1">Q1</a> |
+    <a href="#q2">Q2</a> |
+    <a href="#q3">Q3</a> |
+    <a href="#q4">Q4</a> |
+    <a href="#q5">Q5</a> |
+    <a href="#q6">Q6</a> |
+    <a href="#q7">Q7</a> |
+    <a href="#q8">Q8</a> |
+    <a href="#q9">Q9</a> |
+    <a href="#q10">Q10</a>
+  </nav>
+</header>
+
+<!-- Q1 -->
+<section id="q1" class="question">
+  <div class="qtitle">Q1: Simple HTML Webpage</div>
+  <h2>Welcome to My Webpage</h2>
+  <p>This is a simple paragraph written for the assignment.</p>
+  <p><strong>Name:</strong> Aman Singh</p>
+</section>
+
+<!-- Q2 -->
+<section id="q2" class="question">
+  <div class="qtitle">Q2: Ordered & Unordered Lists</div>
+
+  <h3>Favorite Foods</h3>
+  <ol>
+    <li>butter chicken </li>
+    <li>malai chap </li>
+    <li>chili potato </li>
+  </ol>
+
+  <h3>Favorite web series </h3>
+  <ul>
+    <li>Mirzapur</li>
+    <li>The family man</li>
+    <li>Witcher</li>
+  </ul>
+</section>
+
+<!-- Q3 -->
+<section id="q3" class="question">
+  <div class="qtitle">Q3: Image with Alt Text</div>
+  <img src="dog_fool.jpg" alt="dogesh bhai with flower ✌️"
+       width="300"
+       height="300">
+</section>
+
+<!-- Q4 -->
+<section id="q4" class="question">
+  <div class="qtitle">Q4: Inline, Internal & External CSS</div>
+
+  <h2 style="color:red;">Inline CSS Example</h2>
+  <h3 class="internal-css">Internal CSS Example</h3>
+  <p class="external-example">External CSS Example</p>
+
+  <p>
+    <small>
+      External CSS linked using:
+      &lt;link rel="stylesheet" href="wd.css"&gt;
+    </small>
+  </p>
+</section>
+
+<!-- Q5 -->
+<section id="q5" class="question">
+  <div class="title">Q5: Form with Inputs</div>
+
+  <form>
+    <label>Name:</label>
+    <input type="text"><br><br>
+
+    <label>Password:</label>
+    <input type="password"><br><br>
+
+    <label>Gender:</label>
+    <input type="radio" name="gender"> Male
+    <input type="radio" name="gender"> Female<br><br>
+
+    <label>Hobbies:</label>
+    <input type="checkbox"> Reading
+    <input type="checkbox"> Gaming
+    <input type="checkbox"> Music<br><br>
+
+    <input type="submit" value="Submit">
+  </form>
+</section>
+
+<!-- Q6 -->
+<section id="q6" class="question">
+  <div class="qtitle">Q6: Audio & Video</div>
+
+  <video width="300" controls>
+    <source src="bmw-m4-sample.mp4" type="video/mp4">
+  </video>
+
+  <br><br>
+
+  <audio controls>
+    <source src="Doraemon title song hindi.mp3" type="audio/mpeg">
+    Audio not supported
+  </audio>
+</section>
+
+<!-- Q7 -->
+<section id="q7" class="question">
+  <div class="qtitle">Q7: College Department</div>
+
+  <h3>Computer Science Department</h3>
+
+  <table class="faculty">
+    <tr>
+      <th>Name</th>
+      <th>Designation</th>
+    </tr>
+    <tr>
+      <td>Ms.Shivangi chaudhary</td>
+      <td>HOD</td>
+    </tr>
+    <tr>
+      <td>Ms.Rafat fatima</td>
+      <td>Coordinator</td>
+    </tr>
+  </table>
+
+  <h4>Courses Offered</h4>
+  <ol>
+    <li>Data Structures</li>
+    <li>Operating Systems</li>
+    <li>Web Development</li>
+    <li>cloud computing </li>
+    <li>Human compution intraction </li>
+    <li>robotis</li>
+    <li>VFX</li>
+  </ol>
+
+  <h4>Facilities</h4>
+  <ul>
+    <li>Hitech Computer Lab</li>
+    <li>24*7 Library access with updated books </li>
+    <li>Smart Classrooms</li>
+    <li>Pure drinking water </li>
+    <li>supportive director</li>
+    <li>top class management</li>
+    <li>Focus on practical knowledge</li>
+
+  </ul>
+</section>
+
+<!-- Q8 -->
+<section id="q8" class="question">
+  <div class="qtitle">Q8: Interactive List (JS)</div>
+
+  <ul id="itemList">
+    <li>Item 1</li>
+  </ul>
+
+  <input type="text" id="newItem" placeholder="New item">
+  <button id="addBtn">Add</button>
+</section>
+
+<!-- Q9 -->
+<section id="q9" class="question">
+  <div class="qtitle">Q9: Form Validation</div>
+
+  <form id="valForm" class="boxed-form">
+    <label>Name:</label>
+    <input type="text" id="vname"><br><br>
+
+    <label>Email:</label>
+    <input type="text" id="vemail"><br><br>
+
+    <label>Phone:</label>
+    <input type="text" id="vphone" maxlength="10"><br><br>
+
+    <input type="submit" value="Submit">
+  </form>
+</section>
+
+<!-- Q10 -->
+<section id="q10" class="question">
+  <div class="qtitle">Q10: Simple Calculator</div>
+
+  <div class="calculator-box">
+    <input type="number" id="num1" placeholder="Number 1">
+    <input type="number" id="num2" placeholder="Number 2"><br><br>
+
+    <select id="op">
+      <option value="add">Add</option>
+      <option value="sub">Subtract</option>
+      <option value="mul">Multiply</option>
+      <option value="div">Divide</option>
+    </select>
+
+    <button id="calcBtn">Calculate</button>
+
+    <div id="result">
+      Result: <span id="resVal">—</span>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Q2 -->
-  <section id="q2" class="question">
-    <div class="qtitle">Q2: Ordered & Unordered Lists</div>
-    <div class="example">
-      <h3>My Favorite Foods</h3>
-      <ol>
-        <li>Pizza</li>
-        <li>Biryani</li>
-        <li>Pasta</li>
-      </ol>
+<footer class="site-footer">
+  <p>
+    © 2025 <strong>Aman Singh Pvt. Ltd.</strong>  
+    <br>
+    All Rights Reserved.
+  </p>
+  <p class="footer-note">
+    This website is created for Web Development Lab Assignment.
+  </p>
+</footer>
 
-      <h3>My Favorite Movies</h3>
-      <ul>
-        <li>KGF</li>
-        <li>Avengers</li>
-        <li>Interstellar</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- Q3 -->
-  <section id="q3" class="question">
-    <div class="qtitle">Q3: Image with alt text & fixed size</div>
-    <div class="example">
-      <h3>Sample Image</h3>
-      <!-- Replace src with actual image file when available -->
-      <img src="placeholder.jpg" alt="A sample placeholder image for assignment" width="300" height="200">
-      <p><small>Note: Replace <code>placeholder.jpg</code> with your actual image file before submitting.</small></p>
-    </div>
-  </section>
-
-  <!-- Q4 -->
-  <section id="q4" class="question">
-    <div class="qtitle">Q4: Inline, Internal & External CSS</div>
-    <div class="example">
-      <h1 style="color:red;">This is Inline CSS (example)</h1>
-
-      <style>
-        /* Internal CSS specific to this card (demonstration) */
-        #q4 h2 { color: blue; font-size: 20px; margin: 6px 0; }
-      </style>
-      <h2>This is Internal CSS (example)</h2>
-
-      <p class="external-example">This paragraph imitates External CSS styling (green text).</p>
-
-      <p><small>External CSS would normally be linked as: &lt;link rel="stylesheet" href="style.css"&gt;</small></p>
-
-      <pre class="code">&lt;!-- Inline: &lt;h1 style="color:red;"&gt;... --&gt;
-&lt;!-- Internal: &lt;style&gt; h2 { color:blue; } &lt;/style&gt; --&gt;
-&lt;!-- External: &lt;link rel="stylesheet" href="style.css"&gt; --&gt;</pre>
-      <script>
-        /* For visible external-like styling inside single file: */
-        document.querySelectorAll('.external-example').forEach(e => {
-          e.style.color = 'green';
-          e.style.fontSize = '16px';
-        });
-      </script>
-    </div>
-  </section>
-
-  <!-- Q5 -->
-  <section id="q5" class="question">
-    <div class="qtitle">Q5: Form with various inputs</div>
-    <div class="example">
-      <h3>Registration Form (example)</h3>
-      <form>
-        <div><label>Name:</label><input type="text" name="name"></div><br>
-        <div><label>Password:</label><input type="password" name="password"></div><br>
-        <div>
-          <label>Gender:</label>
-          <input type="radio" name="gender" value="male"> Male
-          <input type="radio" name="gender" value="female"> Female
-        </div><br>
-        <div>
-          <label>Hobbies:</label>
-          <input type="checkbox" name="hobby" value="reading"> Reading
-          <input type="checkbox" name="hobby" value="gaming"> Gaming
-          <input type="checkbox" name="hobby" value="music"> Music
-        </div><br>
-        <input type="submit" value="Submit">
-      </form>
-    </div>
-  </section>
-
-  <!-- Q6 -->
-  <section id="q6" class="question">
-    <div class="qtitle">Q6: Video & Audio with controls</div>
-    <div class="example media">
-      <div>
-        <h4>Video (controls)</h4>
-        <!-- Replace video.mp4 with actual file -->
-        <video width="300" controls>
-          <source src="video.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-      </div>
-
-      <div>
-        <h4>Audio (controls)</h4>
-        <!-- Replace audio.mp3 with actual file -->
-        <audio controls>
-          <source src="audio.mp3" type="audio/mpeg">
-          Your browser does not support the audio element.
-        </audio>
-      </div>
-    </div>
-    <p><small>Note: Replace <code>video.mp4</code> and <code>audio.mp3</code> with real files when available.</small></p>
-  </section>
-
-  <!-- Q7 -->
-  <section id="q7" class="question">
-    <div class="qtitle">Q7: College Department Page</div>
-    <div class="example">
-      <h2>Computer Science Department</h2>
-
-      <h3>Faculty List</h3>
-      <table class="faculty">
-        <thead>
-          <tr><th>Name</th><th>Designation</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Dr. A Sharma</td><td>HOD</td></tr>
-          <tr><td>Prof. B Singh</td><td>Assistant Professor</td></tr>
-        </tbody>
-      </table>
-
-      <h3>Courses Offered</h3>
-      <ol>
-        <li>Data Structures</li>
-        <li>Operating Systems</li>
-        <li>Web Development</li>
-      </ol>
-
-      <h3>Facilities Available</h3>
-      <ul>
-        <li>Computer Lab</li>
-        <li>Library</li>
-        <li>Smart Classrooms</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- Q8 -->
-  <section id="q8" class="question">
-    <div class="qtitle">Q8: Interactive List (JavaScript)</div>
-    <div class="example">
-      <h3>Add Items to List</h3>
-      <ul id="itemList">
-        <li>Item 1</li>
-      </ul>
-      <input type="text" id="newItem" placeholder="New item text">
-      <button id="addBtn">Add</button>
-
-      <p><small>Uses <code>document.createElement</code> and <code>appendChild</code>.</small></p>
-    </div>
-  </section>
-
-  <!-- Q9 -->
-  <section id="q9" class="question">
-    <div class="qtitle">Q9: Simple Form Validation (JS)</div>
-    <div class="example">
-      <h3>Validation Form</h3>
-      <form id="valForm">
-        <div><label>Name:</label><input type="text" id="vname"></div><br>
-        <div><label>Email:</label><input type="text" id="vemail"></div><br>
-        <div><label>Phone:</label><input type="text" id="vphone" maxlength="10" placeholder="10 digits"></div><br>
-        <input type="submit" value="Submit">
-      </form>
-    </div>
-  </section>
-
-  <!-- Q10 -->
-  <section id="q10" class="question">
-    <div class="qtitle">Q10: Simple Calculator (Functions)</div>
-    <div class="example">
-      <h3>Calculator</h3>
-      <input type="number" id="num1" placeholder="Number 1">
-      <input type="number" id="num2" placeholder="Number 2"><br><br>
-
-      <select id="op">
-        <option value="add">Add</option>
-        <option value="sub">Subtract</option>
-        <option value="mul">Multiply</option>
-        <option value="div">Divide</option>
-      </select>
-
-      <button id="calcBtn">Calculate</button>
-
-      <div id="result">Result: <span id="resVal">—</span></div>
-    </div>
-  </section>
-
-  <!-- Footer / Print note -->
-  <footer style="margin-top:18px; font-size:13px; color:#333;">
-    <p><strong>Print / Export:</strong> Use browser's Print (Ctrl+P) and choose "Save as PDF" if you need PDF. Each Q area is bordered and optimized for print.</p>
-  </footer>
-
-  <!-- JavaScript for Q8, Q9, Q10 -->
-  <script>
-    // Q8: Interactive list
-    document.getElementById('addBtn').addEventListener('click', function() {
-      const txt = document.getElementById('newItem').value.trim();
-      if (!txt) {
-        alert('Please type an item before adding.');
-        return;
-      }
-      const li = document.createElement('li');
-      li.textContent = txt;
-      document.getElementById('itemList').appendChild(li);
-      document.getElementById('newItem').value = '';
-    });
-
-    // Q9: Simple validation
-    document.getElementById('valForm').addEventListener('submit', function(evt) {
-      evt.preventDefault();
-      const name = document.getElementById('vname').value.trim();
-      const email = document.getElementById('vemail').value.trim();
-      const phone = document.getElementById('vphone').value.trim();
-
-      if (name === '') { alert('Name cannot be empty'); return; }
-      if (!email.includes('@')) { alert('Email must contain @'); return; }
-      // Check digits-only and length 10
-      const phoneDigits = phone.replace(/\D/g, '');
-      if (phoneDigits.length !== 10) { alert('Phone must have exactly 10 digits'); return; }
-
-      alert('Form is valid — you can now submit (demo).');
-    });
-
-    // Q10: Calculator
-    document.getElementById('calcBtn').addEventListener('click', function() {
-      const a = parseFloat(document.getElementById('num1').value);
-      const b = parseFloat(document.getElementById('num2').value);
-      const op = document.getElementById('op').value;
-      if (isNaN(a) || isNaN(b)) {
-        alert('Please enter valid numbers.');
-        return;
-      }
-      let res = null;
-      if (op === 'add') res = a + b;
-      else if (op === 'sub') res = a - b;
-      else if (op === 'mul') res = a * b;
-      else if (op === 'div') {
-        if (b === 0) { alert('Cannot divide by zero'); return; }
-        res = a / b;
-      }
-      document.getElementById('resVal').textContent = res;
-    });
-  </script>
+<script src="wd.js"></script>
 </body>
 </html>
